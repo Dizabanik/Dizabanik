@@ -27,20 +27,52 @@ Currently researching Sequoia α, an experimental compact reasoning-classifier a
 
 ## Selected Projects
 
-<p>
-  <a href="https://github.com/dizabanik/still">
-    <img width="320" src="https://denvercoder1-github-readme-stats.vercel.app/api/pin/?username=dizabanik&repo=still&theme=vision-friendly-dark&hide_border=true">
-  </a>
-  <a href="https://github.com/dizabanik/kama">
-    <img width="320" src="https://denvercoder1-github-readme-stats.vercel.app/api/pin/?username=dizabanik&repo=kama&theme=vision-friendly-dark&hide_border=true">
-  </a>
-  <a href="https://github.com/dizabanik/rstack">
-    <img width="320" src="https://denvercoder1-github-readme-stats.vercel.app/api/pin/?username=dizabanik&repo=rstack&theme=vision-friendly-dark&hide_border=true">
-  </a>
-  <a href="https://github.com/dizabanik/realistic-smoke">
-    <img width="320" src="https://denvercoder1-github-readme-stats.vercel.app/api/pin/?username=dizabanik&repo=realistic-smoke&theme=vision-friendly-dark&hide_border=true">
-  </a>
-</p>
+<table>
+<tr>
+  <td width="50%" valign="top">
+    <a href="https://github.com/Dizabanik/still">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/pin/?username=Dizabanik&amp;repo=still&amp;theme=dark_github_repocard&amp;hide_border=true&amp;description_lines_count=2">
+        <source media="(prefers-color-scheme: light)" srcset="https://github-stats-extended.vercel.app/api/pin/?username=Dizabanik&amp;repo=still&amp;theme=light_github_repocard&amp;hide_border=true&amp;description_lines_count=2">
+        <img alt="Whisky / still repository card" src="https://github-stats-extended.vercel.app/api/pin/?username=Dizabanik&amp;repo=still&amp;theme=light_github_repocard&amp;hide_border=true&amp;description_lines_count=2" width="400">
+      </picture>
+    </a>
+    <p><strong><a href="https://github.com/Dizabanik/still">Whisky / still</a></strong><br>An experimental systems-language compiler written in C with LLVM code generation and ownership-aware memory abstractions.</p>
+  </td>
+  <td width="50%" valign="top">
+    <a href="https://github.com/Dizabanik/kama">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/pin/?username=Dizabanik&amp;repo=kama&amp;theme=dark_github_repocard&amp;hide_border=true&amp;description_lines_count=2">
+        <source media="(prefers-color-scheme: light)" srcset="https://github-stats-extended.vercel.app/api/pin/?username=Dizabanik&amp;repo=kama&amp;theme=light_github_repocard&amp;hide_border=true&amp;description_lines_count=2">
+        <img alt="Kama repository card" src="https://github-stats-extended.vercel.app/api/pin/?username=Dizabanik&amp;repo=kama&amp;theme=light_github_repocard&amp;hide_border=true&amp;description_lines_count=2" width="400">
+      </picture>
+    </a>
+    <p><strong><a href="https://github.com/Dizabanik/kama">Kama</a></strong><br>A header-only C11 hash map with Swiss-table-style probing, SIMD paths, and short-key optimizations.</p>
+  </td>
+</tr>
+<tr>
+  <td width="50%" valign="top">
+    <a href="https://github.com/Dizabanik/cedarecs">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/pin/?username=Dizabanik&amp;repo=cedarecs&amp;theme=dark_github_repocard&amp;hide_border=true&amp;description_lines_count=2">
+        <source media="(prefers-color-scheme: light)" srcset="https://github-stats-extended.vercel.app/api/pin/?username=Dizabanik&amp;repo=cedarecs&amp;theme=light_github_repocard&amp;hide_border=true&amp;description_lines_count=2">
+        <img alt="Cedar ECS repository card" src="https://github-stats-extended.vercel.app/api/pin/?username=Dizabanik&amp;repo=cedarecs&amp;theme=light_github_repocard&amp;hide_border=true&amp;description_lines_count=2" width="400">
+      </picture>
+    </a>
+    <p><strong><a href="https://github.com/Dizabanik/cedarecs">Cedar ECS</a></strong><br>A C11 entity-component system with typed APIs, cached queries, parallel iteration, and reproducible benchmarks.</p>
+  </td>
+  <td width="50%" valign="top">
+    <a href="https://github.com/Dizabanik/realistic-smoke">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/pin/?username=Dizabanik&amp;repo=realistic-smoke&amp;theme=dark_github_repocard&amp;hide_border=true&amp;description_lines_count=2">
+        <source media="(prefers-color-scheme: light)" srcset="https://github-stats-extended.vercel.app/api/pin/?username=Dizabanik&amp;repo=realistic-smoke&amp;theme=light_github_repocard&amp;hide_border=true&amp;description_lines_count=2">
+        <img alt="Realistic Smoke repository card" src="https://github-stats-extended.vercel.app/api/pin/?username=Dizabanik&amp;repo=realistic-smoke&amp;theme=light_github_repocard&amp;hide_border=true&amp;description_lines_count=2" width="400">
+      </picture>
+    </a>
+    <p><strong><a href="https://github.com/Dizabanik/realistic-smoke">Realistic Smoke</a></strong><br>A server-side Minecraft smoke and ventilation simulation with spatial diffusion and bounded runtime costs.</p>
+  </td>
+</tr>
+</table>
 
 ## Core Technologies
 
