@@ -37,7 +37,7 @@ Currently researching Sequoia α, an experimental compact reasoning-classifier a
         <img alt="Whisky / still repository card" src="https://github-stats-extended.vercel.app/api/pin/?username=Dizabanik&amp;repo=still&amp;theme=light_github_repocard&amp;hide_border=true&amp;description_lines_count=2" width="400">
       </picture>
     </a>
-    <p><strong><a href="https://github.com/Dizabanik/still">Whisky / still</a></strong><br>An experimental systems-language compiler written in C with LLVM code generation and ownership-aware memory abstractions.</p>
+    <p><strong><a href="https://github.com/Dizabanik/still">Whisky / still</a></strong><br>A native systems programming language combining ownership-aware memory, contract-based verification, SIMD, and tensor programming.</p>
   </td>
   <td width="50%" valign="top">
     <a href="https://github.com/Dizabanik/kama">
