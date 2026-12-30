@@ -37,7 +37,7 @@ Currently researching Sequoia α, an experimental compact reasoning-classifier a
         <img alt="Whisky / still repository card" src="https://github-stats-extended.vercel.app/api/pin/?username=Dizabanik&amp;repo=whisky&amp;theme=light_github_repocard&amp;hide_border=true&amp;description_lines_count=2" width="400">
       </picture>
     </a>
-    <p><strong><a href="https://github.com/Dizabanik/whisky">Whisky</a></strong><br>A native systems programming language combining ownership-aware memory, contract-based verification, SIMD, and tensor programming.</p>
+    <p><strong><a href="https://github.com/Dizabanik/whisky">Whisky</a></strong><br>A systems programming language that automatically finds bugs and mathematically proves contracts at compile time. Native performance through LLVM, built-in PyTorch support and Lean 4 integration.</p>
   </td>
   <td width="50%" valign="top">
     <a href="https://github.com/Dizabanik/kama">
